@@ -1,0 +1,18 @@
+============================================
+      ELECTRONICS STORE - PRODUCTS          
+============================================
+ID    Name                         Brand      Category       Price(Rs) 
+--------------------------------------------
+101   Samsung Galaxy S24           Samsung    Smartphone     74999.00  
+102   Apple iPhone 15              Apple      Smartphone     79999.00  
+103   Sony WH-1000XM5              Sony       Headphones     29999.00  
+104   Dell XPS 15 Laptop           Dell       Laptop         149999.00 
+105   LG 4K OLED TV 55"            LG         Television     119999.00 
+106   Canon EOS R50 Camera         Canon      Camera         64999.00  
+107   Apple iPad Pro               Apple      Tablet         89999.00  
+108   JBL Flip 6 Speaker           JBL        Speaker        9999.00   
+109   search                       lalllllli  main           500000.00 
+109   lalsss                       lalss      lalss          10000000000000.00
+--------------------------------------------
+Total Products: 10
+============================================
